@@ -4,4 +4,8 @@ Welcome to the notes wiki!
 
 * Productivity and Quality
 
+1 facebook flow 
+[home]
 http://flowtype.org/
+[articles]
+http://www.crmarsh.com/flow/
